@@ -67,8 +67,8 @@ Actions to take in consideration before sending emails.
 
 Commons issues and their respective solutions.
 
-#### Authentication failed:
+#### Authentication failed
 * Check the username/password used and read the guide section relating to these fields again.
 
-#### Connection refused:
+#### Connection refused
 * Verify SMTP host and port.
