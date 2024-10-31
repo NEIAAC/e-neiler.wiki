@@ -39,7 +39,7 @@ Instructions on how to configure SMTP settings and input email details.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Hello ${NAME}, your new balance is ${AMOUNT}`.
 
 ### Table
-* Pick a table file to get dynamic content from.
+* Pick a table file to get dynamic content from, both CSV and modern spreadsheet files are accepted.
 * The file picker that opens will only allow supported file types.
 * Each row represents an email to be sent, the **first row** is used to get the column names and is therefore **skipped/reserved**.
 ***
@@ -66,6 +66,7 @@ Recommendations before sending emails:
 * Double-check input fields for accuracy.
 * Ensure all files referenced in the attachments directory exist.
 * Monitor the log output for error messages, which will be highlighted in red.
+* Remember that the first row of the given table is skipped and considered as the _headers_ row!
 * Refer to the examples in [this folder](https://github.com/NEIAAC/e-neiler/tree/main/example) if further guidance is needed.
 
 # Troubleshooting
