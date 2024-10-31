@@ -40,11 +40,14 @@ Instructions on how to fill inputs and what each one does.
 ### Table
 * Pick a table file to get dynamic content from.
 * The file picker that opens will only allow supported file types.
-* Each row represents an email to be sent, the **first row** is used as column names and is therefore **skipped/reserved**.
-* The **1st column** is always the address to send the email to and is **required**, it should not be named to avoid conflicts with dynamic content.
-* The **2nd column** represents the array of files to attach to the email and **can be left empty**, do not name this column as well.
+* Each row represents an email to be sent, the **first row** is used to get the column names and is therefore **skipped/reserved**.
+***
+* The **1st column** is *always* the address to send the email to and is **required**, you can still change it's name to whatever you want.
+***
+* The **2nd column** will *always* represent the array of files to attach to the email and **can be left empty**, you can also name it anything.
 * You can attach multiple files by separating them with commas, e.g `file1.pdf,file2.pdf`.
 * Read the next item on this guide for more details on how files are loaded from paths using their name.
+***
 * Every other column should be named and used for dynamic content.
 * When writing dynamic content, the table file must have columns with the name of every variable used in any other field.
 * You can leave columns empty in rows where you don't need that dynamic content.
