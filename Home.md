@@ -65,6 +65,7 @@ Actions to take in consideration before sending emails.
 * Double-check all input fields.
 * Ensure all attachments files exist in the attachment directory beforehand.
 * Watch for error messages in the run logs, they will be shown in red.
+* If you can't understand a certain section of the documentation, the examples in [this](https://github.com/NEIAAC/e-neiler/tree/main/example) folder may help you.
 
 # Troubleshooting
 
