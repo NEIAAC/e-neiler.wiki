@@ -1,6 +1,6 @@
 # Fields
 
-Instructions on how to fill inputs and what each one does.
+Instructions on how to configure SMTP settings and input email details.
 
 ### Host
 * Check your email provider for documentation on the correct SMTP host.
@@ -9,6 +9,7 @@ Instructions on how to fill inputs and what each one does.
 ### Port
 * Check your email provider for documentation on the correct SMTP port.
 * Common ports are 587 (TLS) and 465 (SSL).
+* Default value is `587`.
 * Gmail uses port `587`.
 
 ### Username
@@ -59,17 +60,17 @@ Instructions on how to fill inputs and what each one does.
 
 # Tips
 
-Actions to take in consideration before sending emails.
+Recommendations before sending emails:
 
-* Test with a controlled small group first.
-* Double-check all input fields.
-* Ensure all attachments files exist in the attachment directory beforehand.
-* Watch for error messages in the run logs, they will be shown in red.
-* If you can't understand a certain section of the documentation, the examples in [this](https://github.com/NEIAAC/e-neiler/tree/main/example) folder may help you.
+* Test by sending to a small, controlled group.
+* Double-check input fields for accuracy.
+* Ensure all files referenced in the attachments directory exist.
+* Monitor the log output for error messages, which will be highlighted in red.
+* Refer to the examples in [this folder](https://github.com/NEIAAC/e-neiler/tree/main/example) if further guidance is needed.
 
 # Troubleshooting
 
-Commons issues and their respective solutions.
+Common issues and solutions.
 
 #### Authentication failed
 * Check the username/password used and read the guide section relating to these fields again.
