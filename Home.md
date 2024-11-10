@@ -25,10 +25,10 @@ Instructions on how to configure SMTP settings and input email details.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Weekly Report - ${DATE}`.
 
 ### From
-* Used to set the corresponding header in the email protocol.
 * This input is optional if the SMTP Username has a @ since we will automatically build it, like so:
   * If the SMTP Username is [person@example.com] and the _From_ header is empty then it automatically gets written by the program before sending.
   * If the SMTP Username is [myusername] and the _From_ header is empty then the submit action **fails** because without a @ in the SMTP username this field is mandatory to be written manually by the user!
+* Used to set the corresponding header in the email protocol.
 * Even when the field is optional you can still fill it in manually if you need to overwrite our automatic string build.
 
 ## Reply
