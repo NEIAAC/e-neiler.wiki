@@ -24,6 +24,13 @@ Instructions on how to configure SMTP settings and input email details.
 * Used as the email title.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Weekly Report - ${DATE}`.
 
+### From
+* Used to set the corresponding header in the email protocol.
+* This input is optional if the SMTP Username has a @ since we will automatically build it, like so:
+  * person@example.com **becomes** "person" <person@example.com>
+  * myusername **fails** because without a @ in the SMTP username this field is mandatory to be written by the user!
+* Even when the field is optional you can still fill it in if you need to overwrite our automatic string build.
+
 ### CC
 * This field is **optional**.
 * Separate multiple emails with commas, e.g `person1@example.com,person2@example.com`.
