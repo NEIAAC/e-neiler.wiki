@@ -31,6 +31,11 @@ Instructions on how to configure SMTP settings and input email details.
   * If the SMTP Username is [myusername] and the _From_ header is empty then the submit action **fails** because without a @ in the SMTP username this field is mandatory to be written manually by the user!
 * Even when the field is optional you can still fill it in manually if you need to overwrite our automatic string build.
 
+## Reply
+* This field is **optional**, by default it uses the From header value.
+* Use it to show an address other than the one that sent the email when the receiver wants to reply.
+* Use `${VARIABLE_ID}` for dynamic content. e.g `${REPLY_1},not-dynamic@example.com,${REPLY_2}`.
+
 ### CC
 * This field is **optional**.
 * Separate multiple emails with commas, e.g `person1@example.com,person2@example.com`.
