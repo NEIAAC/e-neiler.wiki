@@ -20,6 +20,9 @@ Instructions on how to configure SMTP settings and input email details.
 * Check your email provider for documentation on what to use as the SMTP password.
 * Gmail needs you to generate an app password from the account page to use in external applications, using your normal account password will not work!
 
+### Delay
+* Some email providers block requests if too many emails are sent in a flash, this setting controls the spacing (in seconds) between each email sent, to protect against such rate limits. For safety reasons, there is a minium value attached to this setting.
+
 ### Subject
 * Used as the email title.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Weekly Report - ${DATE}`.
