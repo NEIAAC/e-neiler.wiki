@@ -34,7 +34,7 @@ Instructions on how to configure SMTP settings and input email details.
 * Used to set the corresponding header in the email protocol.
 * Even when the field is optional you can still fill it in manually if you need to overwrite our automatic string build.
 
-## Reply
+### Reply
 * This field is **optional**, by default it uses the From header value.
 * Use it to show an address other than the one that sent the email when the receiver wants to reply.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `${REPLY_1},not-dynamic@example.com,${REPLY_2}`.
