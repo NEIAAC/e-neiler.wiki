@@ -70,6 +70,7 @@ Instructions on how to configure SMTP settings and input email details.
 
 ### Attachments
 * Pick a directory to get attachments from.
+* You must pick a directory even if you are not sending any files, the app can't tell if you want to send files before runtime.
 * The app expects every attachment that is going to be used to be in that single directory
 * Each file in the second column of the table is then loaded by joining the picked directory with the file name from the table.
 
