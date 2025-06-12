@@ -8,7 +8,8 @@ Instructions on how to configure SMTP settings and input email details.
 
 ### Port
 * Check your email provider for documentation on the correct SMTP port.
-* Common ports are 587 (TLS) and 465 (SSL). Note that TLS is the only protocol tested with the app, SSL may not always work due to being an outdated standard. The encryption protocol is explicitily hardcoded to prevent sending unencrypted communications.
+* Common ports are 587 (TLS) and 465 (SSL). Note that only TLS has been thoroughly tested, SSL is an outdated protocol. 
+* The encryption protocol is explicitly hardcoded as TLS to prevent sending unencrypted communications, it cannot be changed.
 * Default value is `587`.
 * Gmail uses port `587`.
 
