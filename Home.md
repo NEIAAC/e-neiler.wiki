@@ -51,7 +51,8 @@ Instructions on how to configure SMTP settings and input email details.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `${BCC_1},not-dynamic@example.com,${BCC_2}`.
 
 ### Body
-* Pick a text or HTML file for your email body. If need a custom signature you will have to use HTML, e.g using the <img> tag if you want an image at the end.
+* Pick a text or HTML file for your email body. 
+* To place a custom signature you will have to use HTML, e.g using an <img> tag that points to a URL hosting the image.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Hello ${NAME}, your new balance is ${AMOUNT}`.
 
 ### Table
