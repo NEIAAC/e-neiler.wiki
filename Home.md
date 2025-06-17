@@ -52,7 +52,7 @@ Instructions on how to configure SMTP settings and input email details.
 
 ### Body
 * Pick a text or HTML file for your email body. 
-* To place a custom signature you will have to use HTML, e.g using an <img> tag that points to a URL hosting the image.
+* To place a custom signature you will have to use HTML, e.g using an `<img>` tag that points to a URL hosting the image.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Hello ${NAME}, your new balance is ${AMOUNT}`.
 
 ### Table
