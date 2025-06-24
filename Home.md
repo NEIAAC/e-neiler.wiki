@@ -63,7 +63,7 @@ Instructions on how to configure SMTP settings and input email details.
 * The **1st column** is *always* the address to send the email to and is **required**, you can still change it's name to whatever you want.
 ***
 * The **2nd column** will *always* represent the array of files to attach to the email and **can be left empty**, you can also name it anything.
-* You can attach multiple files by separating them with commas, e.g `file1.pdf,file2.pdf`.
+* You can attach multiple files by separating them with `#`, e.g `file1.pdf#file2.pdf`.
 * Read the next item on this guide for more details on how files are loaded from paths using their name.
 ***
 * Every other column should be named and used for dynamic content.
