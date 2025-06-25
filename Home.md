@@ -27,7 +27,6 @@ Instructions on how to configure SMTP settings and input email details.
 ### Subject
 * Used as the email title.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Workshop Certificate - ${FIRST_NAME}`.
-* See [here](https://github.com/NEIAAC/e-neiler/blob/main/example/template.txt) for an example.
 
 ### From
 * This input is optional if the SMTP Username has a @ since we will automatically build it, like so:
@@ -55,6 +54,7 @@ Instructions on how to configure SMTP settings and input email details.
 * Pick a text or HTML file for your email body. 
 * To place a custom signature you will have to use HTML, e.g using an `<img>` tag that points to a URL hosting the image.
 * Use `${VARIABLE_ID}` for dynamic content. e.g `Hello ${NAME}, your new balance is ${AMOUNT}`.
+* See [here](https://github.com/NEIAAC/e-neiler/blob/main/example/template.txt) for an example.
 
 ### Table
 * Pick a table file to get dynamic content from, both CSV and modern spreadsheet files are accepted.
