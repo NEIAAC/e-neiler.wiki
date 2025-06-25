@@ -26,7 +26,8 @@ Instructions on how to configure SMTP settings and input email details.
 
 ### Subject
 * Used as the email title.
-* Use `${VARIABLE_ID}` for dynamic content. e.g `Weekly Report - ${DATE}`.
+* Use `${VARIABLE_ID}` for dynamic content. e.g `Workshop Certificate - ${FIRST_NAME}`.
+* See [here](https://github.com/NEIAAC/e-neiler/blob/main/example/template.txt) for an example.
 
 ### From
 * This input is optional if the SMTP Username has a @ since we will automatically build it, like so:
@@ -69,6 +70,7 @@ Instructions on how to configure SMTP settings and input email details.
 * Every other column should be named and used for dynamic content.
 * When writing dynamic content, the table file must have columns with the name of every variable used in any other field.
 * You can leave columns empty in rows where you don't need that dynamic content.
+* See [here](https://github.com/NEIAAC/e-neiler/blob/main/example/table.csv) for an example.
 
 ### Attachments
 * Pick a directory to get attachments from.
